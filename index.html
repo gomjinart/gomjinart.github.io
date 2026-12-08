@@ -54,7 +54,8 @@
   .btn-sub { padding: 13px 24px; background: #FFFDF9; color: #3A2C23; border: 1.5px solid #D8C5AE; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px; }
 
   .mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .mosaic img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; border: 3px solid #FFFFFF; box-shadow: 0 10px 24px rgba(94, 70, 48, 0.10); }
+  .mosaic a { display: block; line-height: 0; border-radius: 18px; -webkit-tap-highlight-color: transparent; }
+  .mosaic img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 18px; border: 3px solid #FFFFFF; box-shadow: 0 10px 24px rgba(94, 70, 48, 0.10); }
 
   /* Story band */
   .story-band { background: #EEF5E4; border-top: 2px dashed #D3E3BE; border-bottom: 2px dashed #D3E3BE; padding: 36px 24px; }
@@ -168,6 +169,7 @@
     .btns { flex-direction: column; align-items: stretch; gap: 8px; }
     .btn-primary, .btn-sub { text-align: center; padding: 13px 16px; font-size: 14px; }
     .mosaic { gap: 8px; }
+    .mosaic a { border-radius: 14px; }
     .mosaic img { border-radius: 14px; border-width: 2px; }
 
     .story-band { padding: 24px 14px; }
@@ -286,15 +288,15 @@
         <div><strong>1.3천+</strong>단골 고객</div>
       </div>
       <div class="btns">
-        <a class="btn-primary" href="https://www.idus.com/v2/artist/49f1629c-0158-491b-8966-fbd615ccd39e/product" target="_blank">아이디어스 전체 작품 보기 ›</a>
-        <a class="btn-sub" href="https://pf.kakao.com/_QdUuK" target="_blank">💬 카카오톡 채널 문의</a>
+        <a class="btn-primary" href="https://www.idus.com/v2/artist/49f1629c-0158-491b-8966-fbd615ccd39e/product">아이디어스 전체 작품 보기 ›</a>
+        <a class="btn-sub" href="https://pf.kakao.com/_QdUuK">💬 카카오톡 채널 문의</a>
       </div>
     </div>
     <div class="mosaic">
-      <img src="assets/led_clock.jpg" alt="드로잉 일러스트 LED 시계 액자">
-      <img src="assets/wedding_set.jpg" alt="드로잉 액자 머그컵 웨딩선물세트">
-      <img src="assets/plate.jpg" alt="기념일 레터링 달력접시">
-      <img src="assets/glass_cup.jpg" alt="드로잉 유리컵 미니엽서">
+      <a href="https://www.idus.com/v2/product/4f48930d-3ec0-4148-a65d-fbc0e8eb41d6" aria-label="드로잉 일러스트 LED 시계 액자 상세 보기"><img src="assets/led_clock.jpg" alt="드로잉 일러스트 LED 시계 액자"></a>
+      <a href="https://www.idus.com/v2/product/682be492-09c1-4893-b497-2fad3824b2bf" aria-label="드로잉 액자+머그컵 웨딩선물세트 상세 보기"><img src="assets/wedding_set.jpg" alt="드로잉 액자 머그컵 웨딩선물세트"></a>
+      <a href="https://www.idus.com/v2/product/6eeaf1b3-ae70-47dd-ba95-1fd5246a5598" aria-label="기념일 레터링 달력접시 상세 보기"><img src="assets/plate.jpg" alt="기념일 레터링 달력접시"></a>
+      <a href="https://www.idus.com/v2/product/9e87490b-f6d8-4698-8c58-70a9aafcf5f7" aria-label="드로잉 유리컵+미니엽서 상세 보기"><img src="assets/glass_cup.jpg" alt="드로잉 유리컵 미니엽서"></a>
     </div>
   </section>
 </div>
@@ -322,51 +324,51 @@
     <p class="sec-sub">클릭하면 아이디어스 상세 페이지로 이동합니다. (전 작품 무료배송)</p>
   </div>
   <div class="products" id="product-grid">
-    <a class="p-card" href="https://www.idus.com/v2/product/4f48930d-3ec0-4148-a65d-fbc0e8eb41d6" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/4f48930d-3ec0-4148-a65d-fbc0e8eb41d6">
       <img src="assets/led_clock.jpg" alt="드로잉 일러스트 LED 시계 액자">
       <div class="p-body"><div class="p-tag">BEST · 후기 973</div><div class="p-title">드로잉 일러스트 LED 시계 액자</div><div class="p-price">34,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/6eeaf1b3-ae70-47dd-ba95-1fd5246a5598" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/6eeaf1b3-ae70-47dd-ba95-1fd5246a5598">
       <img src="assets/plate.jpg" alt="기념일 레터링 달력접시">
       <div class="p-body"><div class="p-tag">집들이·단체할인</div><div class="p-title">기념일 레터링 달력접시</div><div class="p-price">19,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/682be492-09c1-4893-b497-2fad3824b2bf" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/682be492-09c1-4893-b497-2fad3824b2bf">
       <img src="assets/wedding_set.jpg" alt="드로잉 액자+머그컵 웨딩선물세트">
       <div class="p-body"><div class="p-tag">NEW · 무료선물포장</div><div class="p-title">드로잉 액자+머그컵 2구 웨딩선물세트</div><div class="p-price">63,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/87bc2030-8875-4b72-a4b7-a99b9d5c89e9" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/87bc2030-8875-4b72-a4b7-a99b9d5c89e9">
       <img src="assets/wine_glass.jpg" alt="드로잉 와인잔+미니엽서">
       <div class="p-body"><div class="p-tag">BEST · 후기 417</div><div class="p-title">드로잉 와인잔 + 미니엽서</div><div class="p-price">24,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/9e87490b-f6d8-4698-8c58-70a9aafcf5f7" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/9e87490b-f6d8-4698-8c58-70a9aafcf5f7">
       <img src="assets/glass_cup.jpg" alt="드로잉 유리컵+미니엽서">
       <div class="p-body"><div class="p-tag">후기 282</div><div class="p-title">드로잉 유리컵 + 미니엽서</div><div class="p-price">21,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/8b4c7723-00dd-414d-9635-5f578115e05f" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/8b4c7723-00dd-414d-9635-5f578115e05f">
       <img src="assets/rolling_paper.jpg" alt="롤링페이퍼 결혼 퇴사 선물">
       <div class="p-body"><div class="p-tag">후기 312</div><div class="p-title">롤링페이퍼 결혼·퇴사 선물</div><div class="p-price">22,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/919aaedc-fec6-47c8-b64c-2b8e7ba1dc1b" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/919aaedc-fec6-47c8-b64c-2b8e7ba1dc1b">
       <img src="assets/plaque.jpg" alt="부모님·퇴직 감사패">
       <div class="p-body"><div class="p-tag">감사패 · 상패액자</div><div class="p-title">부모님·환갑·퇴직 감사패</div><div class="p-price">22,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/d020a803-4f23-4259-8676-87aba1ad9538" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/d020a803-4f23-4259-8676-87aba1ad9538">
       <img src="assets/pet_frame.jpg" alt="반려동물 사진 액자">
       <div class="p-body"><div class="p-tag">반려동물 커스텀</div><div class="p-title">강아지·고양이 반려동물 액자</div><div class="p-price">22,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/19188b2e-f887-4eba-9f93-2a8e3d910438" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/19188b2e-f887-4eba-9f93-2a8e3d910438">
       <img src="assets/photo_clock.jpg" alt="사진인화 LED 시계 액자">
       <div class="p-body"><div class="p-tag">빠른배송 · 후기 19</div><div class="p-title">사진인화 LED 시계 액자</div><div class="p-price">33,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/2ac9a5fc-3821-4d67-b01a-55fcd83e5c72" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/2ac9a5fc-3821-4d67-b01a-55fcd83e5c72">
       <img src="assets/wall_illus_clock.jpg" alt="일러스트 원형 벽시계 드로잉">
       <div class="p-body"><div class="p-tag">빠른제작 · 후기 32</div><div class="p-title">일러스트 원형 벽시계 드로잉</div><div class="p-price">23,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/531fb381-e4d8-478f-9fdf-6906bfa3647a" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/531fb381-e4d8-478f-9fdf-6906bfa3647a">
       <img src="assets/wall_photo_clock.jpg" alt="사진 원형 벽시계 드로잉">
       <div class="p-body"><div class="p-tag">빠른제작</div><div class="p-title">사진 원형 벽시계 드로잉</div><div class="p-price">16,000원</div></div>
     </a>
-    <a class="p-card" href="https://www.idus.com/v2/product/b50a2d2e-52a8-427f-9d34-3c16737b061e" target="_blank">
+    <a class="p-card" href="https://www.idus.com/v2/product/b50a2d2e-52a8-427f-9d34-3c16737b061e">
       <img src="assets/arch_frame.jpg" alt="드로잉 일러스트 아치액자">
       <div class="p-body"><div class="p-tag">무료선물포장</div><div class="p-title">드로잉 일러스트 아치액자</div><div class="p-price">19,000원</div></div>
     </a>
@@ -451,7 +453,7 @@
         </div>
       </div>
       <div class="b2b-btns">
-        <a class="btn-kakao" href="https://pf.kakao.com/_QdUuK" target="_blank">💬 카톡 채널 문의</a>
+        <a class="btn-kakao" href="https://pf.kakao.com/_QdUuK">💬 카톡 채널 문의</a>
         <a class="btn-mail" href="mailto:gomjinart@naver.com">✉️ 이메일 문의</a>
       </div>
     </div>
